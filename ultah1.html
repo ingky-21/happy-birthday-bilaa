@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 18th Birthday Bila 🎉</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    background:linear-gradient(135deg,#ff9eb5,#ffc3d6,#ffddea,#fff0f5);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Card */
+
+.card{
+    width:100%;
+    max-width:760px;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.35);
+    border-radius:28px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+    animation:fadeUp 1.2s;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(60px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    text-align:center;
+    color:white;
+    font-size:3rem;
+    text-shadow:0 0 15px rgba(255,255,255,.8);
+}
+
+h2{
+    margin-top:10px;
+    text-align:center;
+    color:white;
+    font-weight:500;
+}
+
+.message{
+    margin-top:35px;
+    background:rgba(255,255,255,.2);
+    border-radius:18px;
+    padding:25px;
+}
+
+.message p{
+    color:white;
+    line-height:2;
+    text-align:left;
+    font-size:18px;
+}
+
+button{
+    display:block;
+    margin:35px auto 0;
+    border:none;
+    background:#ff4f81;
+    color:white;
+    padding:15px 35px;
+    border-radius:40px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 10px 25px rgba(255,79,129,.5);
+}
+
+/* Gift */
+
+.gift{
+    width:90px;
+    height:90px;
+    margin:35px auto;
+    cursor:pointer;
+    transition:.4s;
+    animation:bounce 2s infinite;
+}
+
+.gift:hover{
+    transform:scale(1.15) rotate(-5deg);
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+/* Popup */
+
+.popup{
+    display:none;
+    margin-top:25px;
+    text-align:center;
+    color:white;
+    animation:fadeUp .8s;
+}
+
+.popup h3{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.yes{
+    background:#ff2f68;
+}
+
+.no{
+    background:#777;
+}
+
+/* Floating Hearts */
+
+.heart{
+    position:fixed;
+    bottom:-50px;
+    color:#ff4d88;
+    animation:floatHeart linear infinite;
+    pointer-events:none;
+}
+
+@keyframes floatHeart{
+    from{
+        transform:translateY(0) scale(.5);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh) scale(2);
+        opacity:0;
+    }
+}
+
+/* Balloons */
+
+.balloon{
+    position:fixed;
+    bottom:-120px;
+    font-size:45px;
+    animation:fly linear infinite;
+    pointer-events:none;
+}
+
+@keyframes fly{
+    to{
+        transform:translateY(-130vh);
+    }
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.card{
+    padding:25px;
+}
+
+h1{
+    font-size:2.1rem;
+}
+
+h2{
+    font-size:1.2rem;
+}
+
+.message p{
+    font-size:16px;
+}
+
+button{
+    width:100%;
+}
+
+.gift{
+    width:75px;
+    height:75px;
+}
+
+}
+/* =========================
+   CONFETTI
+========================= */
+
+.confetti{
+    position:fixed;
+    width:12px;
+    height:12px;
+    top:-20px;
+    z-index:999;
+    animation:fall 4s linear forwards;
+}
+
+@keyframes fall{
+
+    to{
+
+        transform:
+        translateY(110vh)
+        rotate(720deg);
+
+        opacity:0;
+
+    }
+
+}
+
+/* =========================
+   LOVE TEXT
+========================= */
+
+.loveText{
+
+    position:fixed;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    color:white;
+
+    font-size:40px;
+
+    font-weight:bold;
+
+    text-shadow:0 0 20px hotpink;
+
+    animation:lovePop 2s;
+
+    z-index:9999;
+
+}
+
+@keyframes lovePop{
+
+0%{
+
+opacity:0;
+
+transform:translate(-50%,-50%) scale(.3);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:translate(-50%,-50%) scale(1.2);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translate(-50%,-50%) scale(1);
+
+}
+
+}
+
+</style>
+</head>
+
+<body>
+<div class="card">
+
+    <h1>🎂 Happy Birthday 🎂</h1>
+
+    <h2>Happy Sweet 18, Bilaa 🤍</h2>
+
+    <div class="message">
+
+        <p>
+            Haii Bilaa...
+        </p>
+
+        <p>
+            Selamat ulang tahun yaa, akhirnya sekarang kamu udah resmi berumur 18 tahun. 🥳🤍
+        </p>
+
+        <p>
+            Semoga di umur yang baru ini kamu selalu diberi kesehatan, kebahagiaan, rezeki yang lancar, dan semua impianmu bisa satu per satu tercapai.
+        </p>
+
+        <p>
+            Makasih ya karena selama ini udah mau berteman sama aku. Makasih juga karena udah jadi orang yang baik, walaupun kadang suka ngambek dikit. 😭
+        </p>
+
+        <p>
+            Tetap semangat ngejar cita-citamu. Semoga nanti kamu benar-benar bisa kerja di kapal seperti yang kamu impikan. Aku yakin kamu pasti bisa. 🤍⚓
+        </p>
+
+        <p>
+            Oh iya... jangan sering bandel ya. Dengerin kata ibu sama abangmu. Mereka marah bukan karena benci, tapi karena sayang sama kamu. ❤️
+        </p>
+
+        <p>
+            Pokoknya semoga tahun ini jadi tahun terbaik buat kamu. Jangan lupa selalu senyum yaa, karena senyummu manis banget. 😊🌸
+        </p>
+
+        <p style="text-align:center;font-size:22px;margin-top:25px;">
+            Selamat Ulang Tahun Bilaa 🎂🤍
+        </p>
+
+    </div>
+
+    <img
+        src="https://cdn-icons-png.flaticon.com/512/869/869869.png"
+        class="gift"
+        id="gift">
+
+    <div class="popup" id="popup">
+
+        <h3>🎁 Ada hadiah kecil buat kamu...</h3>
+
+        <p style="text-align:center;">
+            Klik tombol di bawah yaa 🤍
+        </p>
+
+        <button id="openGift">
+            Buka Hadiah 🎁
+        </button>
+
+    </div>
+
+    <div class="popup" id="question">
+
+        <h3>🤍</h3>
+
+        <p style="text-align:center;font-size:22px;">
+            Bilaa...
+            <br><br>
+            Kamu mau jadi pacar akuu?
+        </p>
+
+        <button class="yes" id="yesBtn">
+            Iyaa ❤️
+        </button>
+
+        <button class="no" id="noBtn">
+            Gamau 🙈
+        </button>
+
+    </div>
+
+    <div class="popup" id="success">
+
+        <h3>💖 YEAYYYY 💖</h3>
+
+        <p style="text-align:center;">
+            Makasih ya Bilaa... 🤍
+            <br><br>
+            Aku bakal berusaha selalu bikin kamu bahagia.
+            Semoga hubungan kita nanti dipenuhi cerita indah, saling menguatkan, dan bisa bertahan selama mungkin. 🌹
+        </p>
+
+    </div>
+
+</div>
+</body>
+
+<script>
+
+// =======================
+// BALON
+// =======================
+
+for(let i=0;i<25;i++){
+
+    let balloon=document.createElement("div");
+
+    balloon.className="balloon";
+
+    balloon.innerHTML=["🎈","🎈","🎈","🎈","🎉"][Math.floor(Math.random()*5)];
+
+    balloon.style.left=Math.random()*100+"vw";
+
+    balloon.style.fontSize=(35+Math.random()*25)+"px";
+
+    balloon.style.animationDuration=(8+Math.random()*8)+"s";
+
+    balloon.style.animationDelay=Math.random()*5+"s";
+
+    document.body.appendChild(balloon);
+
+}
+
+// =======================
+// HATI
+// =======================
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML="❤";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(15+Math.random()*20)+"px";
+
+    heart.style.animationDuration=(5+Math.random()*4)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },9000);
+
+}
+
+setInterval(createHeart,400);
+
+// =======================
+// KLIK KADO
+// =======================
+
+const gift=document.getElementById("gift");
+
+gift.onclick=function(){
+
+    gift.style.display="none";
+
+    document.getElementById("popup").style.display="block";
+
+}
+
+// =======================
+// BUKA HADIAH
+// =======================
+
+document.getElementById("openGift").onclick=function(){
+
+    document.getElementById("popup").style.display="none";
+
+    document.getElementById("question").style.display="block";
+
+}
+
+// =======================
+// TOMBOL "GAMAU" KABUR
+// =======================
+
+const noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+    let x=Math.random()*(window.innerWidth-120);
+
+    let y=Math.random()*(window.innerHeight-80);
+
+    noBtn.style.position="fixed";
+
+    noBtn.style.left=x+"px";
+
+    noBtn.style.top=y+"px";
+
+});
+
+// Untuk HP (sentuh)
+
+noBtn.addEventListener("touchstart",(e)=>{
+
+    e.preventDefault();
+
+    let x=Math.random()*(window.innerWidth-120);
+
+    let y=Math.random()*(window.innerHeight-80);
+
+    noBtn.style.position="fixed";
+
+    noBtn.style.left=x+"px";
+
+    noBtn.style.top=y+"px";
+
+});
+
+// =======================
+// JAWABAN IYA
+// =======================
+
+document.getElementById("yesBtn").onclick = function () {
+
+    confetti();
+
+    setTimeout(() => {
+
+        const nomor = "6282198069106"; // Ganti dengan nomor WhatsApp kamu
+     const pesan = encodeURIComponent(
+`Haii 🤍
+
+Aku mau kok jadi pacarmu. Makasih ya udah bikin website yang lucu buat aku. ❤️🥹`
+);
+
+        window.location.href =
+            "https://wa.me/" + nomor + "?text=" + pesan;
+
+    }, 1500);
+
+}
+
+// ==========================
+// CONFETTI
+// ==========================
+
+function confetti(){
+
+for(let i=0;i<250;i++){
+
+let c=document.createElement("div");
+
+c.className="confetti";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.background=
+`hsl(${Math.random()*360},100%,60%)`;
+
+c.style.animationDuration=
+(2+Math.random()*3)+"s";
+
+document.body.appendChild(c);
+
+setTimeout(()=>{
+
+c.remove();
+
+},5000);
+
+}
+
+showLove();
+
+}
+
+// ==========================
+// LOVE TEXT
+// ==========================
+
+function showLove(){
+
+let love=document.createElement("div");
+
+love.className="loveText";
+
+love.innerHTML="❤️ I Love You Bila ❤️";
+
+document.body.appendChild(love);
+
+setTimeout(()=>{
+
+love.remove();
+
+},4000);
+
+}
+
+</script>
